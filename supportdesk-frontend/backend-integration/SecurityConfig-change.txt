@@ -1,0 +1,18 @@
+In SecurityConfig.java, add CORS support after disabling HTTP Basic:
+
+.cors(cors -> {})
+
+The relevant section should look like:
+
+.formLogin(AbstractHttpConfigurer::disable)
+.httpBasic(AbstractHttpConfigurer::disable)
+.cors(cors -> {})
+.sessionManagement(session -> session
+        .sessionCreationPolicy(SessionCreationPolicy.STATELESS)
+)
+
+Keep the existing authentication rules. In particular, keep only this public matcher:
+
+.requestMatchers("/api/auth/**").permitAll()
+
+Do not make /api/tickets public.
