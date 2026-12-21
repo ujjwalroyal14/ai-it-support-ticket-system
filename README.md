@@ -1,13 +1,3 @@
-Yes. On GitHub:
-
-1. Open your repository.
-2. Click `README.md`.
-3. Click the pencil icon.
-4. Press `Cmd + A`.
-5. Paste the following Markdown.
-6. Scroll down and click **Commit changes**.
-
-```markdown
 # AI IT Support Ticket Management System
 
 A full-stack IT support ticket management platform built with Spring Boot, React, PostgreSQL, JWT authentication, FastAPI, and machine learning.
